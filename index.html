@@ -3,10 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Aether Flight — Télécharger</title>
+<title>Aether Flight — toutes les versions</title>
 <style>
   :root{
     --bg:#070d16; --panel:#0d1725; --line:#1d3145; --cyan:#4de3ff; --txt:#e6f2fb; --dim:#8ba4b8;
+    --green:#5df2a0;
   }
   *{box-sizing:border-box}
   html,body{margin:0;padding:0;background:var(--bg);color:var(--txt);
@@ -43,6 +44,7 @@
     font-weight:700;font-size:14px;padding:12px 20px;border-radius:11px}
   .btn:hover{filter:brightness(1.08)}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+  .btn.small{font-size:12.5px;padding:9px 14px;border-radius:9px}
   .meta{margin-top:12px;font-size:11.5px;color:#5f7a90;letter-spacing:.04em}
   section{margin-top:64px}
   section h3{font-size:12px;letter-spacing:.22em;color:var(--dim);margin:0 0 18px;font-weight:600}
@@ -51,6 +53,39 @@
     display:flex;flex-wrap:wrap;gap:12px;font-size:12px;color:#5f7a90}
   footer a:hover{color:var(--cyan)}
   .dot{color:#2b4356}
+
+  /* ---- liste des versions ---- */
+  .relHead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:16px}
+  .relHead h4{font-size:12px;letter-spacing:.22em;color:var(--dim);font-weight:600;margin:0}
+  .relHead .hint{font-size:11.5px;color:#4f6a80}
+  .rel{
+    display:grid;grid-template-columns:150px 1fr;gap:20px;
+    background:linear-gradient(180deg,#0c1725,#0a121b);
+    border:1px solid var(--line);border-radius:16px;padding:20px 22px;margin-bottom:12px;
+  }
+  @media(max-width:720px){.rel{grid-template-columns:1fr;gap:12px;padding:18px}}
+  .ver{display:flex;flex-direction:column;gap:6px}
+  .ver b{font-size:19px;font-weight:800;letter-spacing:-.01em}
+  .ver .date{font-size:11px;color:#5f7a90;letter-spacing:.06em}
+  .badge{align-self:flex-start;font-size:9.5px;letter-spacing:.18em;font-weight:700;
+    color:#04121a;background:var(--green);padding:3px 8px;border-radius:999px}
+  .badge.old{background:transparent;color:#5f7a90;border:1px solid var(--line)}
+  .files{display:flex;flex-wrap:wrap;gap:10px}
+  .file{display:flex;align-items:center;gap:12px;border:1px solid var(--line);border-radius:12px;
+    padding:10px 12px;min-width:230px;flex:1 1 230px;background:rgba(255,255,255,.012)}
+  .file .ico{width:30px;height:30px;border-radius:8px;display:flex;align-items:center;justify-content:center;
+    font-size:10px;font-weight:800;letter-spacing:.06em;flex:0 0 auto}
+  .ico.win{background:rgba(77,227,255,.14);color:var(--cyan)}
+  .ico.apk{background:rgba(93,242,160,.14);color:var(--green)}
+  .file .txt{min-width:0;flex:1}
+  .file .nm{font-size:12.5px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .file .sz{font-size:11px;color:#5f7a90;margin-top:2px}
+  .file a.dl{font-size:11px;font-weight:700;letter-spacing:.1em;color:var(--cyan);
+    border:1px solid rgba(77,227,255,.3);border-radius:8px;padding:7px 10px;white-space:nowrap}
+  .file a.dl:hover{background:rgba(77,227,255,.12)}
+  .empty{color:#5f7a90;font-size:13px;padding:8px 2px}
+  .notice{margin-top:16px;font-size:12px;color:#7d97ab;line-height:1.7;
+    border-left:2px solid var(--line);padding-left:14px}
 </style>
 </head>
 <body>
@@ -64,35 +99,49 @@
   <h1><span>FLIGHT SIMULATOR</span>Aether Flight</h1>
   <p class="lead">
     Simulateur de vol temps réel : 6 appareils, 111 missions, décollage,
-    atterrissage et vol libre. Le même jeu sur PC et sur Android.
+    atterrissage et vol libre. Le même jeu sur PC et sur Android — toutes les
+    versions sont archivées ci-dessous.
   </p>
 
   <div class="grid">
     <div class="card">
-      <div class="os">WINDOWS · x64</div>
+      <div class="os">WINDOWS · x64 · DERNIÈRE VERSION</div>
       <h2>Aether Flight.exe</h2>
       <p>Version bureau, portable : aucun installeur, aucun compte. Lance l'exe et vole.
          Rendu GPU haute performance, sans plafond de FPS.</p>
-      <a class="btn" href="https://github.com/Yanyan713/aether-flight/releases/latest/download/AetherFlight.exe">Télécharger .exe</a>
+      <a class="btn" href="https://github.com/Yanyan713/aether-flight/releases/latest/download/AetherFlight.exe">Télécharger le .exe</a>
       <div class="meta">≈ 75 Mo · Windows 10/11</div>
     </div>
 
     <div class="card">
-      <div class="os">ANDROID · 6.0+</div>
+      <div class="os">ANDROID · 6.0+ · DERNIÈRE VERSION</div>
       <h2>Aether Flight.apk</h2>
-      <p>Version mobile avec joystick tactile activé par défaut, manette des gaz et
-         boutons latéraux. Trois.js embarqué : fonctionne hors-ligne.</p>
-      <a class="btn" href="https://github.com/Yanyan713/aether-flight/releases/latest/download/AetherFlight.apk">Télécharger .apk</a>
+      <p>Version mobile en portrait, joystick tactile activé par défaut, manette des gaz
+         et boutons sur le côté droit. Three.js embarqué : fonctionne hors-ligne.</p>
+      <a class="btn" href="https://github.com/Yanyan713/aether-flight/releases/latest/download/AetherFlight.apk">Télécharger le .apk</a>
       <div class="meta">≈ 0,7 Mo · arm64 / armv7</div>
     </div>
   </div>
 
   <section>
+    <div class="relHead">
+      <h4>TOUTES LES VERSIONS</h4>
+      <span class="hint" id="relHint">chargement…</span>
+    </div>
+    <div id="relList"><div class="empty">Chargement de l'historique…</div></div>
+    <div class="notice">
+      Chaque version est conservée telle qu'elle a été publiée : les plus anciennes
+      peuvent contenir des bugs corrigés depuis (train d'atterrissage, lacs, double
+      appareil, orientation). Prends la dernière ligne pour jouer.
+    </div>
+  </section>
+
+  <section>
     <h3>DANS LE JEU</h3>
     <ul>
       <li>6 appareils modélisés en 3D (C208, LJ45, CRJ, F-16, A-10, F-35)</li>
-      <li>111 missions réparties en 7 chapitres, déblocage progressif</li>
-      <li>Vol libre / mode sandbox, bombardement, train d'atterrissage</li>
+      <li>111 missions réparties en 8 chapitres, déblocage progressif</li>
+      <li>Vol libre / mode sandbox, bombardement, train d'atterrissage, particules</li>
       <li>HUD style KSP, compteur FPS, écran de commandes</li>
     </ul>
   </section>
@@ -102,7 +151,7 @@
     <ul>
       <li>Télécharge le .apk, puis autorise « Installer des applications inconnues ».</li>
       <li>L'APK est auto-signé : Play Protect peut afficher un avertissement, c'est normal.</li>
-      <li>Lance en paysage — le joystick apparaît automatiquement en vol.</li>
+      <li>Si l'installation échoue, désinstalle d'abord l'ancienne version.</li>
     </ul>
   </section>
 
@@ -110,8 +159,86 @@
     <span>Aether Flight</span><span class="dot">·</span>
     <a href="https://github.com/Yanyan713/aether-flight">Code &amp; releases</a>
     <span class="dot">·</span>
-    <a href="https://github.com/Yanyan713/aether-flight/releases">Toutes les versions</a>
+    <a href="https://github.com/Yanyan713/aether-flight/releases">Historique GitHub</a>
   </footer>
 </div>
+
+<script>
+(function(){
+  var REPO = 'Yanyan713/aether-flight';
+  var list = document.getElementById('relList');
+  var hint = document.getElementById('relHint');
+
+  /* secours hors-ligne / limite d'API */
+  var fallback = [
+    { tag_name:'v1.5', name:'Aether Flight 1.5', published_at:'2026-12-07T11:42:23Z', assets:[
+      { name:'AetherFlight.exe', size:74708292, browser_download_url:'https://github.com/Yanyan713/aether-flight/releases/download/v1.5/AetherFlight.exe' },
+      { name:'AetherFlight.apk', size:722094, browser_download_url:'https://github.com/Yanyan713/aether-flight/releases/download/v1.5/AetherFlight.apk' } ] },
+    { tag_name:'v1.4', name:'Aether Flight 1.4', published_at:'2026-12-07T11:24:48Z', assets:[
+      { name:'AetherFlight-1.4.exe', size:74709950, browser_download_url:'https://github.com/Yanyan713/aether-flight/releases/download/v1.4/AetherFlight-1.4.exe' } ] },
+    { tag_name:'v1.3', name:'Aether Flight v1.3', published_at:'2026-12-07T10:46:14Z', assets:[
+      { name:'AetherFlight-1.2.exe', size:74597476, browser_download_url:'https://github.com/Yanyan713/aether-flight/releases/download/v1.3/AetherFlight-1.2.exe' },
+      { name:'AetherFlight.apk', size:689326, browser_download_url:'https://github.com/Yanyan713/aether-flight/releases/download/v1.3/AetherFlight.apk' } ] }
+  ];
+
+  function mo(n){
+    if (n >= 1048576) return (n/1048576).toFixed(1).replace('.', ',') + ' Mo';
+    if (n >= 1024) return Math.round(n/1024) + ' Ko';
+    return n + ' o';
+  }
+  function frDate(iso){
+    try{
+      var d = new Date(iso);
+      return d.toLocaleDateString('fr-FR', {day:'2-digit', month:'short', year:'numeric'});
+    }catch(e){ return iso.slice(0,10); }
+  }
+  function kind(name){
+    if (/\.exe$/i.test(name)) return 'win';
+    if (/\.apk$/i.test(name)) return 'apk';
+    return null;
+  }
+  function fileRow(a){
+    var k = kind(a.name);
+    var ico = k === 'win' ? '<div class="ico win">EXE</div>' : '<div class="ico apk">APK</div>';
+    var label = k === 'win' ? 'PC' : 'Android';
+    return '<div class="file">' + ico +
+      '<div class="txt"><div class="nm">' + a.name + '</div>' +
+      '<div class="sz">' + label + ' · ' + mo(a.size) + '</div></div>' +
+      '<a class="dl" href="' + a.browser_download_url + '">TÉLÉCHARGER</a></div>';
+  }
+  function render(rel){
+    rel = (rel || []).slice().sort(function(x,y){
+      return new Date(y.published_at) - new Date(x.published_at);
+    });
+    if (!rel.length){ list.innerHTML = '<div class="empty">Aucune version publiée.</div>'; return; }
+    var html = '';
+    rel.forEach(function(r, i){
+      var assets = (r.assets || []).filter(function(a){ return kind(a.name); });
+      var files = assets.length ? assets.map(fileRow).join('')
+                                : '<div class="empty">Aucun fichier pour cette version.</div>';
+      html += '<div class="rel"><div class="ver">' +
+        '<b>' + (r.tag_name || r.name) + '</b>' +
+        '<span class="date">' + frDate(r.published_at) + '</span>' +
+        (i === 0 ? '<span class="badge">DERNIÈRE</span>' : '<span class="badge old">ARCHIVE</span>') +
+        '</div><div class="files">' + files + '</div></div>';
+    });
+    list.innerHTML = html;
+    hint.textContent = rel.length + ' version' + (rel.length > 1 ? 's' : '') + ' · PC + Android';
+  }
+
+  render(fallback);
+
+  fetch('https://api.github.com/repos/' + REPO + '/releases?per_page=100', {
+    headers: { 'Accept': 'application/vnd.github+json' }
+  }).then(function(r){
+    if (!r.ok) throw new Error('http ' + r.status);
+    return r.json();
+  }).then(function(d){
+    if (Array.isArray(d) && d.length) render(d);
+  }).catch(function(){
+    hint.textContent = '3 versions · PC + Android (hors-ligne)';
+  });
+})();
+</script>
 </body>
 </html>
